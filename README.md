@@ -1,4 +1,5 @@
-# *Hopeless V2*
+# *Red Dragon*
+- (Switched to Red Dragon)
 
 ## Important educational disclaimer
 
